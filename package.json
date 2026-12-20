@@ -1,0 +1,16 @@
+{
+  "name": "krave-net",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm --prefix krave-net run dev",
+    "build": "npm --prefix krave-net run build",
+    "preview": "npm --prefix krave-net run preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
